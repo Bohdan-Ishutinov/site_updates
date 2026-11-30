@@ -1,4 +1,4 @@
-<yml_catalog date="2026-11-27 10:57">
+<yml_catalog date="2026-11-30 10:28">
 <offers>
    <offer id="BL3986" available="false">
     <price>622</price>
@@ -26,7 +26,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL1695" available="true">
+   <offer id="BL1695" available="false">
     <price>647</price>
     <price_old>789</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -299,7 +299,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="PJ10520" available="false">
+   <offer id="PJ10520" available="true">
     <price>442</price>
     <price_old>539</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -312,7 +312,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="PJ11770" available="false">
+   <offer id="PJ11770" available="true">
     <price>770</price>
     <price_old>939</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -325,7 +325,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="PJ11780" available="false">
+   <offer id="PJ11780" available="true">
     <price>1746</price>
     <price_old>2129</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -377,7 +377,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="PJ13630" available="false">
+   <offer id="PJ13630" available="true">
     <price>385</price>
     <price_old>469</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -611,7 +611,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL5689" available="true">
+   <offer id="BL5689" available="false">
     <price>1590</price>
     <price_old>1939</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -715,7 +715,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS2662" available="true">
+   <offer id="BLS2662" available="false">
     <price>565</price>
     <price_old>689</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -1248,7 +1248,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL5666" available="true">
+   <offer id="BL5666" available="false">
     <price>319</price>
     <price_old>389</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -1365,7 +1365,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="PJ10550" available="false">
+   <offer id="PJ10550" available="true">
     <price>385</price>
     <price_old>469</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -1456,7 +1456,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL3272" available="true">
+   <offer id="BL3272" available="false">
     <price>713</price>
     <price_old>869</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -2626,7 +2626,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL1778" available="true">
+   <offer id="BL1778" available="false">
     <price>704</price>
     <price_old>859</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -2925,7 +2925,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL9611" available="true">
+   <offer id="BL9611" available="false">
     <price>163</price>
     <price_old>199</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -2951,7 +2951,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL9612" available="false">
+   <offer id="BL9612" available="true">
     <price>1393</price>
     <price_old>1699</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -3250,7 +3250,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="PJ10170" available="false">
+   <offer id="PJ10170" available="true">
     <price>655</price>
     <price_old>799</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -3263,7 +3263,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="PJ11670" available="true">
+   <offer id="PJ11670" available="false">
     <price>1541</price>
     <price_old>1879</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -3276,7 +3276,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="PJ10160" available="false">
+   <offer id="PJ10160" available="true">
     <price>335</price>
     <price_old>409</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -3497,7 +3497,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="F10492" available="false">
+   <offer id="F10492" available="true">
     <price>819</price>
     <price_old>999</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -3549,7 +3549,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS1117" available="false">
+   <offer id="BLS1117" available="true">
     <price>508</price>
     <price_old>619</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -3692,7 +3692,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL9928" available="true">
+   <offer id="BL9928" available="false">
     <price>385</price>
     <price_old>469</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -4407,7 +4407,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL1357" available="true">
+   <offer id="BL1357" available="false">
     <price>467</price>
     <price_old>569</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -4785,7 +4785,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="PJ10830" available="false">
+   <offer id="PJ10830" available="true">
     <price>737</price>
     <price_old>899</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -4876,7 +4876,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="PJ13340" available="false">
+   <offer id="PJ13340" available="true">
     <price>606</price>
     <price_old>739</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -5513,7 +5513,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL5718" available="true">
+   <offer id="BL5718" available="false">
     <price>385</price>
     <price_old>469</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -5617,7 +5617,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS0585" available="true">
+   <offer id="BLS0585" available="false">
     <price>1114</price>
     <price_old>1359</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -6657,7 +6657,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS2400" available="false">
+   <offer id="BLS2400" available="true">
     <price>680</price>
     <price_old>829</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -7190,7 +7190,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="F34983" available="false">
+   <offer id="F34983" available="true">
     <price>942</price>
     <price_old>1149</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -8048,7 +8048,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL3548" available="true">
+   <offer id="BL3548" available="false">
     <price>81</price>
     <price_old>99</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -8061,7 +8061,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS2809" available="true">
+   <offer id="BLS2809" available="false">
     <price>81</price>
     <price_old>99</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -8204,7 +8204,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS0660" available="true">
+   <offer id="BLS0660" available="false">
     <price>171</price>
     <price_old>209</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -8360,7 +8360,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL5684" available="true">
+   <offer id="BL5684" available="false">
     <price>704</price>
     <price_old>859</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -8490,7 +8490,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="PJ10270" available="true">
+   <offer id="PJ10270" available="false">
     <price>647</price>
     <price_old>789</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -8555,7 +8555,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="PJ10780" available="false">
+   <offer id="PJ10780" available="true">
     <price>926</price>
     <price_old>1129</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -8594,7 +8594,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL3285" available="true">
+   <offer id="BL3285" available="false">
     <price>1992</price>
     <price_old>2429</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -8750,7 +8750,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="PJ10060" available="false">
+   <offer id="PJ10060" available="true">
     <price>803</price>
     <price_old>979</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -8763,7 +8763,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="PJ10070" available="false">
+   <offer id="PJ10070" available="true">
     <price>1516</price>
     <price_old>1849</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -9202,7 +9202,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS3636" available="false">
+   <offer id="BLS3636" available="true">
     <price>3115</price>
     <price_old>3799</price_old>
     <category code="7715">Інтимні змазки</category>
@@ -9878,7 +9878,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS0718" available="true">
+   <offer id="BLS0718" available="false">
     <price>4887</price>
     <price_old>5749</price_old>
     <category code="9466">Вібратори</category>
@@ -10541,7 +10541,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL6908" available="true">
+   <offer id="BL6908" available="false">
     <price>3459</price>
     <price_old>4069</price_old>
     <category code="9466">Вібратори</category>
@@ -10970,7 +10970,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL6714" available="true">
+   <offer id="BL6714" available="false">
     <price>1257</price>
     <price_old>1479</price_old>
     <category code="9466">Вібратори</category>
@@ -10983,7 +10983,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL6711" available="true">
+   <offer id="BL6711" available="false">
     <price>1274</price>
     <price_old>1499</price_old>
     <category code="9466">Вібратори</category>
@@ -11503,7 +11503,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL1640" available="true">
+   <offer id="BL1640" available="false">
     <price>1784</price>
     <price_old>2099</price_old>
     <category code="9466">Вібратори</category>
@@ -11620,7 +11620,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL2303" available="true">
+   <offer id="BL2303" available="false">
     <price>1835</price>
     <price_old>2159</price_old>
     <category code="9466">Вібратори</category>
@@ -12387,7 +12387,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL4296" available="true">
+   <offer id="BL4296" available="false">
     <price>2524</price>
     <price_old>2969</price_old>
     <category code="9466">Вібратори</category>
@@ -12660,7 +12660,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL3762" available="false">
+   <offer id="BL3762" available="true">
     <price>1784</price>
     <price_old>2099</price_old>
     <category code="9466">Вібратори</category>
@@ -14131,7 +14131,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS2681" available="true">
+   <offer id="BLS2681" available="false">
     <price>875</price>
     <price_old>1029</price_old>
     <category code="9466">Вібратори</category>
@@ -15097,7 +15097,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL3993" available="true">
+   <offer id="BL3993" available="false">
     <price>1784</price>
     <price_old>2099</price_old>
     <category code="9466">Вібратори</category>
@@ -15436,7 +15436,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL4883" available="true">
+   <offer id="BL4883" available="false">
     <price>2141</price>
     <price_old>2519</price_old>
     <category code="9466">Вібратори</category>
@@ -17195,7 +17195,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL6996" available="false">
+   <offer id="BL6996" available="true">
     <price>3229</price>
     <price_old>3799</price_old>
     <category code="9466">Вібратори</category>
@@ -17429,7 +17429,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL4952" available="true">
+   <offer id="BL4952" available="false">
     <price>2515</price>
     <price_old>2959</price_old>
     <category code="9466">Вібратори</category>
@@ -19784,7 +19784,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL3456" available="true">
+   <offer id="BL3456" available="false">
     <price>2413</price>
     <price_old>2839</price_old>
     <category code="9466">Вібратори</category>
@@ -19797,7 +19797,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL3458" available="true">
+   <offer id="BL3458" available="false">
     <price>2413</price>
     <price_old>2839</price_old>
     <category code="9466">Вібратори</category>
@@ -20200,7 +20200,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL5423" available="true">
+   <offer id="BL5423" available="false">
     <price>1045</price>
     <price_old>1229</price_old>
     <category code="9466">Вібратори</category>
@@ -20590,7 +20590,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL9616" available="true">
+   <offer id="BL9616" available="false">
     <price>5482</price>
     <price_old>6449</price_old>
     <category code="9466">Вібратори</category>
@@ -20668,7 +20668,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL4836" available="false">
+   <offer id="BL4836" available="true">
     <price>2694</price>
     <price_old>3169</price_old>
     <category code="9466">Вібратори</category>
@@ -21474,7 +21474,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL8106" available="true">
+   <offer id="BL8106" available="false">
     <price>3994</price>
     <price_old>4699</price_old>
     <category code="9466">Вібратори</category>
@@ -21553,7 +21553,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL4826" available="true">
+   <offer id="BL4826" available="false">
     <price>8049</price>
     <price_old>9469</price_old>
     <category code="9466">Вібратори</category>
@@ -22866,7 +22866,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL5433" available="true">
+   <offer id="BL5433" available="false">
     <price>1019</price>
     <price_old>1199</price_old>
     <category code="9466">Вібратори</category>
@@ -23828,7 +23828,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL3042" available="true">
+   <offer id="BL3042" available="false">
     <price>2184</price>
     <price_old>2569</price_old>
     <category code="9478">Вагінальні кульки та тренажери</category>
@@ -24765,7 +24765,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL6932" available="true">
+   <offer id="BL6932" available="false">
     <price>3331</price>
     <price_old>3919</price_old>
     <category code="9466">Вібратори</category>
@@ -25012,7 +25012,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL2200" available="true">
+   <offer id="BL2200" available="false">
     <price>1767</price>
     <price_old>2079</price_old>
     <category code="9466">Вібратори</category>
@@ -26159,7 +26159,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL4520" available="true">
+   <offer id="BL4520" available="false">
     <price>1980</price>
     <price_old>2329</price_old>
     <category code="9480">Фалоімітатори</category>
@@ -26627,7 +26627,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL2722" available="true">
+   <offer id="BL2722" available="false">
     <price>1070</price>
     <price_old>1259</price_old>
     <category code="9478">Вагінальні кульки та тренажери</category>
@@ -27095,7 +27095,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL6086" available="true">
+   <offer id="BL6086" available="false">
     <price>2124</price>
     <price_old>2499</price_old>
     <category code="9466">Вібратори</category>
@@ -27524,7 +27524,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL8506" available="true">
+   <offer id="BL8506" available="false">
     <price>25244</price>
     <price_old>29699</price_old>
     <category code="9456">Секс-машини</category>
@@ -27953,7 +27953,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL5058" available="true">
+   <offer id="BL5058" available="false">
     <price>2158</price>
     <price_old>2539</price_old>
     <category code="9466">Вібратори</category>
@@ -28109,7 +28109,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL8761" available="true">
+   <offer id="BL8761" available="false">
     <price>5694</price>
     <price_old>6699</price_old>
     <category code="9466">Вібратори</category>
@@ -28772,7 +28772,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS2291" available="true">
+   <offer id="BLS2291" available="false">
     <price>5014</price>
     <price_old>5899</price_old>
     <category code="9466">Вібратори</category>
@@ -34586,7 +34586,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="AL20327" available="true">
+   <offer id="AL20327" available="false">
     <price>1852</price>
     <price_old>2179</price_old>
     <category code="9480">Фалоімітатори</category>
@@ -35987,7 +35987,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS3900" available="true">
+   <offer id="BLS3900" available="false">
     <price>2031</price>
     <price_old>2389</price_old>
     <category code="9466">Вібратори</category>
@@ -37742,7 +37742,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS4436" available="true">
+   <offer id="BLS4436" available="false">
     <price>1470</price>
     <price_old>1729</price_old>
     <category code="9480">Фалоімітатори</category>
@@ -39124,7 +39124,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS1263" available="false">
+   <offer id="BLS1263" available="true">
     <price>127</price>
     <price_old>159</price_old>
     <category code="3275">Презервативи</category>
@@ -39163,7 +39163,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS1261" available="false">
+   <offer id="BLS1261" available="true">
     <price>127</price>
     <price_old>159</price_old>
     <category code="3275">Презервативи</category>
@@ -39254,7 +39254,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS1269" available="true">
+   <offer id="BLS1269" available="false">
     <price>11999</price>
     <price_old>14999</price_old>
     <category code="3275">Презервативи</category>
@@ -39267,7 +39267,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS1268" available="true">
+   <offer id="BLS1268" available="false">
     <price>11999</price>
     <price_old>14999</price_old>
     <category code="3275">Презервативи</category>
@@ -39280,7 +39280,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS1267" available="true">
+   <offer id="BLS1267" available="false">
     <price>11999</price>
     <price_old>14999</price_old>
     <category code="3275">Презервативи</category>
@@ -39306,7 +39306,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL8039" available="true">
+   <offer id="BL8039" available="false">
     <price>103</price>
     <price_old>129</price_old>
     <category code="3275">Презервативи</category>
@@ -39384,7 +39384,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS2392" available="false">
+   <offer id="BLS2392" available="true">
     <price>1335</price>
     <price_old>1669</price_old>
     <category code="3275">Презервативи</category>
@@ -39717,7 +39717,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS0755" available="false">
+   <offer id="BLS0755" available="true">
     <price>39</price>
     <price_old>49</price_old>
     <category code="3275">Презервативи</category>
@@ -39731,7 +39731,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS0757" available="false">
+   <offer id="BLS0757" available="true">
     <price>39</price>
     <price_old>49</price_old>
     <category code="3275">Презервативи</category>
@@ -39745,7 +39745,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS0756" available="false">
+   <offer id="BLS0756" available="true">
     <price>39</price>
     <price_old>49</price_old>
     <category code="3275">Презервативи</category>
@@ -40318,7 +40318,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS0788" available="true">
+   <offer id="BLS0788" available="false">
     <price>839</price>
     <price_old>1049</price_old>
     <category code="3275">Презервативи</category>
@@ -40539,7 +40539,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS2383" available="false">
+   <offer id="BLS2383" available="true">
     <price>767</price>
     <price_old>959</price_old>
     <category code="3275">Презервативи</category>
@@ -40548,11 +40548,11 @@
     <picture>https://bunnylove.com.ua/content/images/21/52366547227061_+b2823d2d37.jpg</picture>
     <vendor>SKYN</vendor>
     <name lang="ua"><![CDATA[Безлатексні преміум-презервативи SKYN Elite 10 шт, ультратонкі]]></name>
-    <description lang="ua"><![CDATA[На 15 % тонші, ніж SKYN Original! Пропонуємо купити безлатексні презервативи SKYN Elite — ультратонкі та ультрам’які, створені для чуттєвого досвіду. Ідеальний варіант для тих, хто не може використовувати латекс, і водночас хоче отримати максимум від близькості! Дуже добре розтягуються, ідеально облягають тіло й не мають жодного запаху. Виготовлені із запатентованого матеріалу SKYNFEEL®.    Ультратонкі безлатексні презервативи SKYN Elite спеціально розроблені для максимально природних відчуттів. Виготовлені з революційного матеріалу SKYNFEEL® — поліізопрену, що не містить натурального каучукового латексу.    Характеристики безлатексних презервативів SKYN Elite:          на 15 % тонші, ніж презервативи SKYN Original;         м’який та комфортний матеріал, який ідеально облягає тіло;         практично не відчуваються під час близькості!         вкриті приємною на дотик шовковистою змазкою;         природний відтінок;         жодного неприємного запаху!         36 шт у пакованні.         Презервативи SKYN® не містять інгредієнтів тваринного походження та ноноксинолу 9. Ретельно протестовані на відповідність найвищим стандартам безпеки та забезпечують захист від небажаної вагітності та ІПСШ.    Змащені несперміцидною силіконовою олією SK-70 (диметикон).    Максимальний комфорт без алергії!         Матеріал: поліізопрен SKYNFEEL®.    Покриття: несперміцидний силікон SK-70 (диметикон).    Номінальна довжина: 18,5 см.    Номінальний діаметр: 5,3 см.  ]]></description>
+    <description lang="ua"><![CDATA[На 15 % тонші, ніж SKYN Original! Пропонуємо купити безлатексні презервативи SKYN Elite — ультратонкі та ультрам’які, створені для чуттєвого досвіду. Ідеальний варіант для тих, хто не може використовувати латекс, і водночас хоче отримати максимум від близькості! Дуже добре розтягуються, ідеально облягають тіло й не мають жодного запаху. Виготовлені із запатентованого матеріалу SKYNFEEL®.    Ультратонкі безлатексні презервативи SKYN Elite спеціально розроблені для максимально природних відчуттів. Виготовлені з революційного матеріалу SKYNFEEL® — поліізопрену, що не містить натурального каучукового латексу.    Характеристики безлатексних презервативів SKYN Elite:          на 15 % тонші, ніж презервативи SKYN Original;         м’який та комфортний матеріал, який ідеально облягає тіло;         практично не відчуваються під час близькості!         вкриті приємною на дотик шовковистою змазкою;         природний відтінок;         жодного неприємного запаху!         Презервативи SKYN® не містять інгредієнтів тваринного походження та ноноксинолу 9. Ретельно протестовані на відповідність найвищим стандартам безпеки та забезпечують захист від небажаної вагітності та ІПСШ.    Змащені несперміцидною силіконовою олією SK-70 (диметикон).    Максимальний комфорт без алергії!         Матеріал: поліізопрен SKYNFEEL®.    Покриття: несперміцидний силікон SK-70 (диметикон).    Номінальна довжина: 18,5 см.    Номінальний діаметр: 5,3 см.                                          ]]></description>
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS2393" available="false">
+   <offer id="BLS2393" available="true">
     <price>1279</price>
     <price_old>1599</price_old>
     <category code="3275">Презервативи</category>
@@ -40561,7 +40561,7 @@
     <picture>https://bunnylove.com.ua/content/images/22/52707261370480_+5528a08d02.jpg</picture>
     <vendor>SKYN</vendor>
     <name lang="ua"><![CDATA[Безлатексні преміум-презервативи SKYN Elite 24 шт, ультратонкі]]></name>
-    <description lang="ua"><![CDATA[На 15 % тонші, ніж SKYN Original! Пропонуємо купити безлатексні презервативи SKYN Elite — ультратонкі та ультрам’які, створені для чуттєвого досвіду. Ідеальний варіант для тих, хто не може використовувати латекс, і водночас хоче отримати максимум від близькості! Дуже добре розтягуються, ідеально облягають тіло й не мають жодного запаху. Виготовлені із запатентованого матеріалу SKYNFEEL®.    Ультратонкі безлатексні презервативи SKYN Elite спеціально розроблені для максимально природних відчуттів. Виготовлені з революційного матеріалу SKYNFEEL® — поліізопрену, що не містить натурального каучукового латексу.    Характеристики безлатексних презервативів SKYN Elite:          на 15 % тонші, ніж презервативи SKYN Original;         м’який та комфортний матеріал, який ідеально облягає тіло;         практично не відчуваються під час близькості!         вкриті приємною на дотик шовковистою змазкою;         природний відтінок;         жодного неприємного запаху!         36 шт у пакованні.         Презервативи SKYN® не містять інгредієнтів тваринного походження та ноноксинолу 9. Ретельно протестовані на відповідність найвищим стандартам безпеки та забезпечують захист від небажаної вагітності та ІПСШ.    Змащені несперміцидною силіконовою олією SK-70 (диметикон).    Максимальний комфорт без алергії!         Матеріал: поліізопрен SKYNFEEL®.    Покриття: несперміцидний силікон SK-70 (диметикон).    Номінальна довжина: 18,5 см.    Номінальний діаметр: 5,3 см.  ]]></description>
+    <description lang="ua"><![CDATA[На 15 % тонші, ніж SKYN Original! Пропонуємо купити безлатексні презервативи SKYN Elite — ультратонкі та ультрам’які, створені для чуттєвого досвіду. Ідеальний варіант для тих, хто не може використовувати латекс, і водночас хоче отримати максимум від близькості! Дуже добре розтягуються, ідеально облягають тіло й не мають жодного запаху. Виготовлені із запатентованого матеріалу SKYNFEEL®.    Ультратонкі безлатексні презервативи SKYN Elite спеціально розроблені для максимально природних відчуттів. Виготовлені з революційного матеріалу SKYNFEEL® — поліізопрену, що не містить натурального каучукового латексу.    Характеристики безлатексних презервативів SKYN Elite:          на 15 % тонші, ніж презервативи SKYN Original;         м’який та комфортний матеріал, який ідеально облягає тіло;         практично не відчуваються під час близькості!         вкриті приємною на дотик шовковистою змазкою;         природний відтінок;         жодного неприємного запаху!         Презервативи SKYN® не містять інгредієнтів тваринного походження та ноноксинолу 9. Ретельно протестовані на відповідність найвищим стандартам безпеки та забезпечують захист від небажаної вагітності та ІПСШ.    Змащені несперміцидною силіконовою олією SK-70 (диметикон).    Максимальний комфорт без алергії!         Матеріал: поліізопрен SKYNFEEL®.    Покриття: несперміцидний силікон SK-70 (диметикон).    Номінальна довжина: 18,5 см.    Номінальний діаметр: 5,3 см.                                          ]]></description>
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
@@ -40574,11 +40574,11 @@
     <picture>https://bunnylove.com.ua/content/images/24/75768678133480_+3d923f489d.jpg</picture>
     <vendor>SKYN</vendor>
     <name lang="ua"><![CDATA[Безлатексні преміум-презервативи SKYN Elite 3 шт, ультратонкі]]></name>
-    <description lang="ua"><![CDATA[На 15 % тонші, ніж SKYN Original! Пропонуємо купити безлатексні презервативи SKYN Elite — ультратонкі та ультрам’які, створені для чуттєвого досвіду. Ідеальний варіант для тих, хто не може використовувати латекс, і водночас хоче отримати максимум від близькості! Дуже добре розтягуються, ідеально облягають тіло й не мають жодного запаху. Виготовлені із запатентованого матеріалу SKYNFEEL®.    Ультратонкі безлатексні презервативи SKYN Elite спеціально розроблені для максимально природних відчуттів. Виготовлені з революційного матеріалу SKYNFEEL® — поліізопрену, що не містить натурального каучукового латексу.    Характеристики безлатексних презервативів SKYN Elite:          на 15 % тонші, ніж презервативи SKYN Original;         м’який та комфортний матеріал, який ідеально облягає тіло;         практично не відчуваються під час близькості!         вкриті приємною на дотик шовковистою змазкою;         природний відтінок;         жодного неприємного запаху!         36 шт у пакованні.         Презервативи SKYN® не містять інгредієнтів тваринного походження та ноноксинолу 9. Ретельно протестовані на відповідність найвищим стандартам безпеки та забезпечують захист від небажаної вагітності та ІПСШ.    Змащені несперміцидною силіконовою олією SK-70 (диметикон).    Максимальний комфорт без алергії!         Матеріал: поліізопрен SKYNFEEL®.    Покриття: несперміцидний силікон SK-70 (диметикон).    Номінальна довжина: 18,5 см.    Номінальний діаметр: 5,3 см.  ]]></description>
+    <description lang="ua"><![CDATA[На 15 % тонші, ніж SKYN Original! Пропонуємо купити безлатексні презервативи SKYN Elite — ультратонкі та ультрам’які, створені для чуттєвого досвіду. Ідеальний варіант для тих, хто не може використовувати латекс, і водночас хоче отримати максимум від близькості! Дуже добре розтягуються, ідеально облягають тіло й не мають жодного запаху. Виготовлені із запатентованого матеріалу SKYNFEEL®.    Ультратонкі безлатексні презервативи SKYN Elite спеціально розроблені для максимально природних відчуттів. Виготовлені з революційного матеріалу SKYNFEEL® — поліізопрену, що не містить натурального каучукового латексу.    Характеристики безлатексних презервативів SKYN Elite:          на 15 % тонші, ніж презервативи SKYN Original;         м’який та комфортний матеріал, який ідеально облягає тіло;         практично не відчуваються під час близькості!         вкриті приємною на дотик шовковистою змазкою;         природний відтінок;         жодного неприємного запаху!         Презервативи SKYN® не містять інгредієнтів тваринного походження та ноноксинолу 9. Ретельно протестовані на відповідність найвищим стандартам безпеки та забезпечують захист від небажаної вагітності та ІПСШ.    Змащені несперміцидною силіконовою олією SK-70 (диметикон).    Максимальний комфорт без алергії!         Матеріал: поліізопрен SKYNFEEL®.    Покриття: несперміцидний силікон SK-70 (диметикон).    Номінальна довжина: 18,5 см.    Номінальний діаметр: 5,3 см.                                          ]]></description>
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS2407" available="false">
+   <offer id="BLS2407" available="true">
     <price>1903</price>
     <price_old>2379</price_old>
     <category code="3275">Презервативи</category>
@@ -40587,7 +40587,7 @@
     <picture>https://bunnylove.com.ua/content/images/25/44355283875564_+3b56861f84.jpg</picture>
     <vendor>SKYN</vendor>
     <name lang="ua"><![CDATA[Безлатексні преміум-презервативи SKYN Elite 36 шт, ультратонкі]]></name>
-    <description lang="ua"><![CDATA[На 15 % тонші, ніж SKYN Original! Пропонуємо купити безлатексні презервативи SKYN Elite — ультратонкі та ультрам’які, створені для чуттєвого досвіду. Ідеальний варіант для тих, хто не може використовувати латекс, і водночас хоче отримати максимум від близькості! Дуже добре розтягуються, ідеально облягають тіло й не мають жодного запаху. Виготовлені із запатентованого матеріалу SKYNFEEL®.    Ультратонкі безлатексні презервативи SKYN Elite спеціально розроблені для максимально природних відчуттів. Виготовлені з революційного матеріалу SKYNFEEL® — поліізопрену, що не містить натурального каучукового латексу.    Характеристики безлатексних презервативів SKYN Elite:          на 15 % тонші, ніж презервативи SKYN Original;         м’який та комфортний матеріал, який ідеально облягає тіло;         практично не відчуваються під час близькості!         вкриті приємною на дотик шовковистою змазкою;         природний відтінок;         жодного неприємного запаху!         36 шт у пакованні.         Презервативи SKYN® не містять інгредієнтів тваринного походження та ноноксинолу 9. Ретельно протестовані на відповідність найвищим стандартам безпеки та забезпечують захист від небажаної вагітності та ІПСШ.    Змащені несперміцидною силіконовою олією SK-70 (диметикон).    Максимальний комфорт без алергії!         Матеріал: поліізопрен SKYNFEEL®.    Покриття: несперміцидний силікон SK-70 (диметикон).    Номінальна довжина: 18,5 см.    Номінальний діаметр: 5,3 см.  ]]></description>
+    <description lang="ua"><![CDATA[На 15 % тонші, ніж SKYN Original! Пропонуємо купити безлатексні презервативи SKYN Elite — ультратонкі та ультрам’які, створені для чуттєвого досвіду. Ідеальний варіант для тих, хто не може використовувати латекс, і водночас хоче отримати максимум від близькості! Дуже добре розтягуються, ідеально облягають тіло й не мають жодного запаху. Виготовлені із запатентованого матеріалу SKYNFEEL®.    Ультратонкі безлатексні презервативи SKYN Elite спеціально розроблені для максимально природних відчуттів. Виготовлені з революційного матеріалу SKYNFEEL® — поліізопрену, що не містить натурального каучукового латексу.    Характеристики безлатексних презервативів SKYN Elite:          на 15 % тонші, ніж презервативи SKYN Original;         м’який та комфортний матеріал, який ідеально облягає тіло;         практично не відчуваються під час близькості!         вкриті приємною на дотик шовковистою змазкою;         природний відтінок;         жодного неприємного запаху!         Презервативи SKYN® не містять інгредієнтів тваринного походження та ноноксинолу 9. Ретельно протестовані на відповідність найвищим стандартам безпеки та забезпечують захист від небажаної вагітності та ІПСШ.    Змащені несперміцидною силіконовою олією SK-70 (диметикон).    Максимальний комфорт без алергії!         Матеріал: поліізопрен SKYNFEEL®.    Покриття: несперміцидний силікон SK-70 (диметикон).    Номінальна довжина: 18,5 см.    Номінальний діаметр: 5,3 см.                                          ]]></description>
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
@@ -41542,7 +41542,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS00004" available="true">
+   <offer id="BLS00004" available="false">
     <price>2095</price>
     <price_old>2619</price_old>
     <category code="3275">Презервативи</category>
@@ -41570,7 +41570,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS00288" available="true">
+   <offer id="BLS00288" available="false">
     <price>407</price>
     <price_old>509</price_old>
     <category code="3275">Презервативи</category>
@@ -41934,7 +41934,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS00015" available="true">
+   <offer id="BLS00015" available="false">
     <price>199</price>
     <price_old>249</price_old>
     <category code="3275">Презервативи</category>
@@ -42116,7 +42116,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="MS40091" available="true">
+   <offer id="MS40091" available="false">
     <price>479</price>
     <price_old>599</price_old>
     <category code="3275">Презервативи</category>
@@ -42466,7 +42466,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS08406" available="true">
+   <offer id="BLS08406" available="false">
     <price>431</price>
     <price_old>539</price_old>
     <category code="3275">Презервативи</category>
@@ -42480,7 +42480,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS00226" available="true">
+   <offer id="BLS00226" available="false">
     <price>407</price>
     <price_old>509</price_old>
     <category code="3275">Презервативи</category>
@@ -42560,7 +42560,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BLS4631" available="true">
+   <offer id="BLS4631" available="false">
     <price>1823</price>
     <price_old>2279</price_old>
     <category code="3275">Презервативи</category>
