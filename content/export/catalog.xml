@@ -1,4 +1,4 @@
-<yml_catalog date="2026-12-26 13:06">
+<yml_catalog date="2026-12-27 16:06">
 <offers>
    <offer id="BL3986" available="false">
     <price>759</price>
@@ -15919,7 +15919,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL6909" available="true">
+   <offer id="BL6909" available="false">
     <price>4069</price>
     <category code="9466">Вібратори</category>
     <attribute_set code="9466">Вібратори</attribute_set>
@@ -28841,7 +28841,7 @@
    </offer>
     <param name="Міра виміру" paramcode="measure" valuecode="measure_pcs">шт.</param>
     <param name="Мінімальна кратність товару" paramcode="ratio">1</param>
-   <offer id="BL7032" available="true">
+   <offer id="BL7032" available="false">
     <price>1529</price>
     <category code="9480">Фалоімітатори</category>
     <attribute_set code="9480">Фалоімітатори</attribute_set>
